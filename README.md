@@ -28,4 +28,4 @@ Files are processed on your device. "Report a problem" sends only the details yo
 
 Use **Report a problem** in the tool, or write to admin@deepnodeaiitsolutions.com. Please do not attach private documents to a public GitHub issue.
 
-Made by [DeepNode AI & IT Solutions](https://deeptechaiitsolutions.com/).
+Made by [DeepNode AI & IT Solutions](https://deepnodeaiitsolutions.com/).
