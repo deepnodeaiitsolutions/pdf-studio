@@ -26,6 +26,6 @@ Files are processed on your device. "Report a problem" sends only the details yo
 
 ## Help
 
-Use **Report a problem** in the tool, or write to info@deeptechaiitsolutions.com. Please do not attach private documents to a public GitHub issue.
+Use **Report a problem** in the tool, or write to admin@deepnodeaiitsolutions.com. Please do not attach private documents to a public GitHub issue.
 
 Made by [DeepNode AI & IT Solutions](https://deeptechaiitsolutions.com/).
